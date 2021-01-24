@@ -1,4 +1,4 @@
-Welcome to the ICP-1 !
+ICP-1 (22-Jan-2021)
 
 # **Question - 1** 
 State differences between Python 2 and Python 3 version.
@@ -8,6 +8,16 @@ Main differences between Python 2 and Python 3 are :
   2. Python 2 rounds the value to the nearest whole number where as Python 3 gives exact value. 
   3. In python 2, print function works without braces where as in python 3, print() function works only with braces,
   4. Python 3 is simple and understandable when compared with Python 2.
+
+    a=7           
+    b=2              
+    result=a/b             
+    print(result) #gives the expected result with float value in python 3                
+
+    print("Python")  #need braces to print in python 3
+Output       
+3.5           
+Python        
 
 # **Question - 2** 
 Input the string “Python” as a list of characters from console, delete at least 2 characters, reverse the resultant string and print it.
