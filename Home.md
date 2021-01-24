@@ -2,7 +2,7 @@ Welcome to the ICP-1 !
 
 # **Question - 1** 
 State differences between Python 2 and Python 3 version.
-## Response
+## Answer
 Main differences between Python 2 and Python 3 are :
   1. Strings are stored in ASCII by default in Python 2 where as strings are stroed in UNICODE by default in Python 3.
   2. Python 2 rounds the value to the nearest whole number where as Python 3 gives exact value. 
@@ -11,7 +11,7 @@ Main differences between Python 2 and Python 3 are :
 
 # **Question - 2** 
 Input the string “Python” as a list of characters from console, delete at least 2 characters, reverse the resultant string and print it.
-## Response      
+## Answer      
    if __name__ == '__main__':           
          print ("enter string\n")         
          n = input() # to enter input in console            
@@ -23,3 +23,8 @@ Output-1 : ntyP
 
 Input-2 : Hello World!                   
 Output-2 : !dlr olleH    
+
+# **Question - 3**       
+Write a program that accepts a sentence and replace each occurrence of ‘python’ with ‘pythons’ without using regex.                          
+## Answer
+ 
