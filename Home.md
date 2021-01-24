@@ -7,17 +7,35 @@ Main differences between Python 2 and Python 3 are :
   1. Strings are stored in ASCII by default in Python 2 where as strings are stroed in UNICODE by default in Python 3.
   2. Python 2 rounds the value to the nearest whole number where as Python 3 gives exact value. 
   3. In python 2, print function works without braces where as in python 3, print() function works only with braces,
-  4. Python 3 is simple and understandable when compared with Python 2.
+  4. xrange() is not available in python 3 where xrange() returns iterator object. The range() function in python 3 is used to iterate a list.
+  5. Python 3 is simple and understandable when compared with Python 2.
 
+    print(type("Python"))      #prints type
+    print(type(b"Python"))     #prints type of bytes stored
+    
     a=7           
     b=2              
     result=a/b             
     print(result) #gives the expected result with float value in python 3                
 
-    print("Python")  #need braces to print in python 3
-Output       
+    print("Python")  #need braces to print in python 3                   
+    
+    list = [1,2,3,4,5,6,7,8]                  
+    for i in range(1,5):    #range funtion iterates the list               
+        print(i),                       
+    for i in xrange(1,5):    #NameError: name 'xrange' is not defined                     
+        print(i),                             
+Output  
+for i in xrange(1,5):                      
+NameError: name 'xrange' is not defined                       
+<class 'str'>                
+<class 'bytes'>               
 3.5           
-Python        
+Python 
+1                
+2               
+3                     
+4                        
 
 # **Question - 2** 
 Input the string “Python” as a list of characters from console, delete at least 2 characters, reverse the resultant string and print it.
