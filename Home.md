@@ -15,9 +15,9 @@ Input the string “Python” as a list of characters from console, delete at le
    _if __name__ == '__main__':_
     _print ("enter string\n") _
     _n = input() 
-_# to enter input in console__
+ to enter input in console
     _s = n[:len(n)//2] + n[len(n)//2+2:] 
-# len() function is used to traverse the string through half the way and skip 2 characters_
+ len() function is used to traverse the string through half the way and skip 2 characters_
     _print("Output string is :\n",s[::-1]) 
-#prints the resultant string in reverse_
+ prints the resultant string in reverse_
 
