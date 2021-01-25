@@ -14,13 +14,13 @@ Main differences between Python 2 and Python 3 are :
     print(type(b"Python"))     #prints type of bytes stored
     
     a=7           
-    b=2              
-    result=a/b             
+    b=2             
+    result=a/b    #dividing a with b 
     print(result) #gives the expected result with float value in python 3                
 
     print("Python")  #need braces to print in python 3                   
     
-    list = [1,2,3,4,5,6,7,8]                  
+    list = [1,2,3,4,5,6,7,8]  #list of length 8              
     for i in range(1,5):    #range funtion iterates the list               
         print(i),                       
     for i in xrange(1,5):    #NameError: name 'xrange' is not defined                     
