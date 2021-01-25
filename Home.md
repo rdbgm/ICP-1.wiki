@@ -10,20 +10,20 @@ Main differences between Python 2 and Python 3 are :
   4. xrange() is not available in python 3 where xrange() returns iterator object. The range() function in python 3 is used to iterate a list.
   5. Python 3 is simple and understandable when compared with Python 2.
 
-    print(type("Python"))      #prints type
-    print(type(b"Python"))     #prints type of bytes stored
+    print(type("Python"))      # prints type
+    print(type(b"Python"))     # prints type of bytes stored
     
     a=7           
     b=2             
-    result=a/b    #dividing a with b 
-    print(result) #gives the expected result with float value in python 3                
+    result=a/b       # dividing a with b 
+    print(result)    #gives the expected result with float value in python 3                
 
     print("Python")  #need braces to print in python 3                   
     
-    list = [1,2,3,4,5,6,7,8]  #list of length 8              
-    for i in range(1,5):    #range funtion iterates the list               
+    list = [1,2,3,4,5,6,7,8]  # list of length 8              
+    for i in range(1,5):      # range funtion iterates the list               
         print(i),                       
-    for i in xrange(1,5):    #NameError: name 'xrange' is not defined                     
+    for i in xrange(1,5):     # displays NameError: name 'xrange' is not defined in python 3                    
         print(i),                             
 Output  
 for i in xrange(1,5):                      
@@ -42,9 +42,9 @@ Input the string “Python” as a list of characters from console, delete at le
 ## Answer      
          if __name__ == '__main__':           
          print ("enter string\n")         
-         n = input() # to enter input in console            
-         s = n[:len(n)//2] + n[len(n)//2+2:] # len() function is used to traverse the string through half the way and skip 2 characters
-         print("Output string is :\n",s[::-1]) #prints the resultant string in reverse     
+         n = input()                           # to enter input in console            
+         s = n[:len(n)//2] + n[len(n)//2+2:]   # len() function is used to traverse the string through half the way and skip 2 characters
+         print("Output string is :\n",s[::-1]) # prints the resultant string in reverse     
             
 Input-1 : Python            
 Output-1 : ntyP  
@@ -58,11 +58,11 @@ Write a program that accepts a sentence and replace each occurrence of ‘python
             if __name__ == '__main__':
                print("Enter the string\n")
                s = input() # enter input in console
-               for i in s.split():   # split() function used to split the given string
+               for i in s.split():                      # split() function used to split the given string
                      if i == "Python":
-                        s = s.replace(i,"Pythons")   #replacing Python with Pythons
+                        s = s.replace(i,"Pythons")      # replacing Python with Pythons
                      elif i == "python":
-                        s = s.replace(i,"pythons")     #replacing python with pythons
+                        s = s.replace(i,"pythons")      # replacing python with pythons
                print(s)
 
 Input-1 : I love python              
