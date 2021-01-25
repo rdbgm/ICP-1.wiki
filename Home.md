@@ -10,15 +10,15 @@ Main differences between Python 2 and Python 3 are :
   4. xrange() is not available in python 3 where xrange() returns iterator object. The range() function in python 3 is used to iterate a list.
   5. Python 3 is simple and understandable when compared with Python 2.
 
-    print(type("Python"))      # prints type
-    print(type(b"Python"))     # prints type of bytes stored
+    print(type("Python"))     # prints type
+    print(type(b"Python"))    # prints type of bytes stored
     
     a=7           
     b=2             
-    result=a/b       # dividing a with b 
-    print(result)    #gives the expected result with float value in python 3                
+    result=a/b                # dividing a with b 
+    print(result)             # gives the expected result with float value in python 3                
 
-    print("Python")  #need braces to print in python 3                   
+    print("Python")           # need braces to print in python 3                   
     
     list = [1,2,3,4,5,6,7,8]  # list of length 8              
     for i in range(1,5):      # range funtion iterates the list               
