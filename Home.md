@@ -55,4 +55,18 @@ Output-2 : !dlr olleH
 # **Question - 3**       
 Write a program that accepts a sentence and replace each occurrence of ‘python’ with ‘pythons’ without using regex.                          
 ## Answer
- 
+            if __name__ == '__main__':
+               print("Enter the string\n")
+               s = input() # enter input in console
+               for i in s.split():   # split() function used to split the given string
+                     if i == "Python":
+                        s = s.replace(i,"Pythons")   #replacing Python with Pythons
+                     elif i == "python":
+                        s = s.replace(i,"pythons")     #replacing python with pythons
+               print(s)
+
+Input-1 : I love python              
+Output-1 : I love pythons
+
+Input-2 : Python is python                    
+Output-2 : Pythons is pythons
